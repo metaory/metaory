@@ -63,7 +63,7 @@
       width="24"
      />
     <b>
-      31
+      35
     </b>
     <img
       valign="middle"
@@ -96,7 +96,7 @@
       width="24"
      />
     <b>
-      20
+      22
     </b>
     <img
       valign="middle"
@@ -1242,7 +1242,7 @@
       width="24"
      />
     <b>
-      16
+      17
     </b>
     <img
       valign="middle"
