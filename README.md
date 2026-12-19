@@ -54,6 +54,39 @@
   <li>
     <img
       valign="middle"
+      src="assets/icons/repo/javascript.svg"
+      width="26"
+     />
+    <img
+      valign="middle"
+      src="assets/icons/app.svg"
+      width="24"
+     />
+    <b>
+      1
+    </b>
+    <img
+      valign="middle"
+      src="assets/icons/repo/star.svg"
+      width="16"
+     />
+    <a
+      href="https://github.com/metaory/whichkey-mac"
+    >
+      <strong>
+        whichkey-mac
+      </strong>
+    </a>
+    <b>
+      &nbsp;
+    </b>
+    <i>
+      🞄 Every shortcut on your Mac, one keypress away
+    </i>
+  </li>
+  <li>
+    <img
+      valign="middle"
       src="assets/icons/repo/rust.svg"
       width="26"
      />
