@@ -347,7 +347,7 @@
       width="24"
      />
     <b>
-      48
+      47
     </b>
     <img
       valign="middle"
