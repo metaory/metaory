@@ -59,6 +59,39 @@
      />
     <img
       valign="middle"
+      src="assets/icons/web-extension.svg"
+      width="24"
+     />
+    <b>
+      0
+    </b>
+    <img
+      valign="middle"
+      src="assets/icons/repo/star.svg"
+      width="16"
+     />
+    <a
+      href="https://github.com/metaory/markdown-picker"
+    >
+      <strong>
+        markdown-picker
+      </strong>
+    </a>
+    <b>
+      &nbsp;
+    </b>
+    <i>
+      🞄 Select any element on a webpage and copy it as Markdown
+    </i>
+  </li>
+  <li>
+    <img
+      valign="middle"
+      src="assets/icons/repo/javascript.svg"
+      width="26"
+     />
+    <img
+      valign="middle"
       src="assets/icons/app.svg"
       width="24"
      />
@@ -1204,7 +1237,7 @@
       width="24"
      />
     <b>
-      85
+      86
     </b>
     <img
       valign="middle"
